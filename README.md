@@ -1,4 +1,4 @@
-<img width="1821" height="853" alt="image" src="https://github.com/user-attachments/assets/95f596db-6864-4b57-9198-bba716dfd79c" /># US E-commerce Customer Retention & Repeat Purchase Analysis
+# US E-commerce Customer Retention & Repeat Purchase Analysis
 Dataset: This project uses fictional US e-commerce data created for portfolio and educational purposes.
 ## Project Overview
 
